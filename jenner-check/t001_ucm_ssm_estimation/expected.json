@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T11:31:36Z",
+  "_captured_run_id": "r_bac6b55e49d64b83a1638f98f2ed8d6f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ssm2.twitter (20 rows, 3 columns).",
+    "NOTE: PROC UCM data=ssm2.twitter",
+    "NOTE: OUTEST dataset ssm2.twitteroutput created with 6 observations.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,27 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SSM2 assigned path=/tmp/work/r_bac6b55e49d64b83a1638f98f2ed8d6f/work/3da2626a-920e-4e97-b173-fe07af2ad4b3.
+NOTE: DATA ssm2.twitter
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote ssm2.twitter (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UCM data=ssm2.twitter
+
+NOTE: BY Group: ric=AAPL
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: PROC UCM: Python renderer (ucm_renderer.py) executed the model via statsmodels.
+NOTE: OUTEST dataset ssm2.twitteroutput created with 6 observations.
+NOTE: ODS plot written: ucm_components.spec.json
+NOTE: ODS plot written: ucm_diagnostics.spec.json
+NOTE: Processed 20 rows.
+NOTE: PROC TRANSPOSE data=ssm2.twitteroutput
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/r_bac6b55e49d64b83a1638f98f2ed8d6f/work/3da2626a-920e-4e97-b173-fe07af2ad4b3/twitteroutput1.avro.
+NOTE: PROC PRINT data=ssm2.twitteroutput1
+
+NOTE: PROC PRINT completed: 1 observations printed, 8 variables
