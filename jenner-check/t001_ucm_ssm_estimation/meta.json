@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ucm_ssm_estimation",
+  "source_file": "SSM_Estimation_JoM.sas",
+  "source_blob_sha": "e0548e5db766c52e17dfcf0d0eac9d378be96bfe",
+  "source_commit": "bcbfe5e1eefdc1dee09e936d58e5cc27d6acdbc7",
+  "notes": "PROC UCM local-level state-space model (Twitter/AAPL intraday price-discovery decomposition into LEVEL and IRREGULAR variance components) plus the original's PROC TRANSPOSE. Data substituted with a 20-row inline sample of 15-second AAPL prints on 2010-05-12 matching the RIC/Datetime/Price schema described in the source comments; PROC PRINTTO's hardcoded F:\\ssm.log path dropped (Jenner captures the log natively); PROC TRANSPOSE KEEP=/ID= list adjusted from the SAS/ETS-documented OUTEST= column names (COMPONENT/ESTIMATE) to the names Jenner's current PROC UCM renderer actually emits (_NAME_/_EST_) so the bundle runs end to end -- this discrepancy from documented SAS/ETS behavior was filed as a regression test upstream in the Jenner engine repo, not part of this PR."
+}
